@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:0F3460&height=200&section=header&text=Hi!%20I'm%20Hizbul&fontSize=42&fontColor=F4F4F9&animation=fadeIn&fontAlignY=38&desc=Unity%20Game%20Programmer%20(C%23)%20%E2%80%A2%202D%20%26%203D%20Game%20Developer&descAlignY=58&descSize=16" width="100%" />
+</div>
 
-<!--
-**servil130/servil130** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  I love crafting unique gameplay mechanics—from <i>cozy</i> simulations and <i>parry</i> systems to procedural <i>wave-arenas</i>.
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
+  <a href="https://servil130.itch.io" target="_blank">
+    <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+<p>
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white" />
+</p>
+
+- 🎮 **Game Dev:** Gameplay Programming, Game Design, Rapid Prototyping (2D & 3D)
+- 📱 **App Dev:** Mobile UI & State Management (Flutter + GetX)
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=servil130&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=servil130&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
