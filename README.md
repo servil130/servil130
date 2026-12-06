@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:0F3460&height=200&section=header&text=Hi!%20I'm%20Hizbul&fontSize=42&fontColor=F4F4F9&animation=fadeIn&fontAlignY=38&desc=Unity%20Game%20Programmer%20(C%23)%20%E2%80%A2%202D%20%26%203D%20Game%20Developer&descAlignY=58&descSize=16" width="100%" />
+  <h1>👋 Hi! I'm Hizbul</h1>
 </div>
 
 <p align="center">
-Hi, i uhhh a boy that love making game with ide..... Everthing use idea dawg, welp currently im learning as game development mainly and side fullstack developer but kinda good at frontend developer.
+  Hi, i uhhh a boy that love making game with ide..... Everthing use idea dawg, welp currently im learning as game development mainly and side fullstack developer but kinda good at frontend developer.
 </p>
 
 <div align="center">
-  <a href="https://servil130.itch.io" target="(https://servil130.itch.io/)">
+  <a href="https://servil130.itch.io" target="_blank">
     <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
   </a>
 </div>
@@ -32,8 +32,4 @@ Hi, i uhhh a boy that love making game with ide..... Everthing use idea dawg, we
 ### 📊 GitHub Stats
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=servil130&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=servil130&theme=tokyo-night&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
