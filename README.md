@@ -31,6 +31,9 @@ Hi, i uhhh a boy that love making game with ide..... Everthing use idea dawg, we
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=servil130&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=servil130&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=servil130&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=servil130&theme=tokyo-night&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
