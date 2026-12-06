@@ -3,11 +3,11 @@
 </div>
 
 <p align="center">
-  I love crafting unique gameplay mechanics—from <i>cozy</i> simulations and <i>parry</i> systems to procedural <i>wave-arenas</i>.
+Hi, i uhhh a boy that love making game with ide..... Everthing use idea dawg, welp currently im learning as game development mainly and side fullstack developer but kinda good at frontend developer.
 </p>
 
 <div align="center">
-  <a href="https://servil130.itch.io" target="_blank">
+  <a href="https://servil130.itch.io" target="(https://servil130.itch.io/)">
     <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
   </a>
 </div>
